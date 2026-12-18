@@ -1,0 +1,6 @@
+modpack.zip
+*.log
+.env
+*token*
+.DS_Store
+Thumbs.db

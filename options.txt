@@ -1,0 +1,10 @@
+﻿version:3955
+lang:ru_ru
+renderDistance:12
+graphicsMode:1
+particles:0
+renderClouds:true
+entityShadows:true
+enableVsync:true
+guiScale:0
+lastServer:createwelt.play.ski:25565
