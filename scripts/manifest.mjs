@@ -20,6 +20,13 @@ function sha256(file) {
   return crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
 }
 
+const modlistPath = path.join(root, 'modlist.json');
+if (fs.existsSync(modlistPath)) {
+  const modlist = JSON.parse(fs.readFileSync(modlistPath, 'utf8'));
+  modlist.pack_version = version;
+  fs.writeFileSync(modlistPath, JSON.stringify(modlist, null, 2), 'utf8');
+}
+
 const entries = [];
 function addFile(abs) {
   const rel = path.relative(root, abs).split(path.sep).join('/');
@@ -52,12 +59,5 @@ const manifest = {
   files: entries
 };
 fs.writeFileSync(path.join(root, 'modpack.json'), JSON.stringify(manifest, null, 2), 'utf8');
-
-const modlistPath = path.join(root, 'modlist.json');
-if (fs.existsSync(modlistPath)) {
-  const modlist = JSON.parse(fs.readFileSync(modlistPath, 'utf8'));
-  modlist.pack_version = version;
-  fs.writeFileSync(modlistPath, JSON.stringify(modlist, null, 2), 'utf8');
-}
 
 console.log(`[manifest] pack ${version}: ${entries.length} files`);

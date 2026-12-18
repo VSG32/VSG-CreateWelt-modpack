@@ -2,7 +2,7 @@
   "pack_version": "1.0.0",
   "mc_version": "1.21.1",
   "loader": "neoforge",
-  "generated_at": "2026-12-18T13:28:15.191Z",
+  "generated_at": "2026-12-18T14:01:19.095Z",
   "files": [
     {
       "path": "config/.gitkeep",
@@ -16,8 +16,8 @@
     },
     {
       "path": "modlist.json",
-      "sha256": "e87832d8e35ae66a4549207844afef85e56a0e4f7b6a7208f287ec53e5aa133c",
-      "size": 15544
+      "sha256": "0e769e290d28a3bcb6a2ff6a4bbefded4e58d403de8bc34c2eb9616a04fa7540",
+      "size": 15571
     },
     {
       "path": "mods/aerowarptics-1.4.0.jar",
