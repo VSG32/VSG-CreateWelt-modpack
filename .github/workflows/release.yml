@@ -36,3 +36,13 @@ jobs:
             modpack.zip
             modpack.json
             modlist.json
+
+      - name: Verify published release
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force verify | Out-Null
+          $base = "https://github.com/VSG32/VSG-CreateWelt-modpack/releases/download/$env:GITHUB_REF_NAME"
+          Invoke-WebRequest -Uri "$base/modpack.json" -OutFile verify/modpack.json -UseBasicParsing
+          Invoke-WebRequest -Uri "$base/modpack.zip" -OutFile verify/modpack.zip -UseBasicParsing
+          Expand-Archive -LiteralPath verify/modpack.zip -DestinationPath verify/files -Force
+          node scripts/verify-release.mjs verify
