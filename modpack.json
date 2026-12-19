@@ -1,13 +1,23 @@
 {
-  "pack_version": "1.0.0",
+  "pack_version": "1.1.0",
   "mc_version": "1.21.1",
   "loader": "neoforge",
-  "generated_at": "2026-12-18T14:01:19.095Z",
+  "generated_at": "2026-12-19T10:22:22.618Z",
   "files": [
     {
       "path": "config/.gitkeep",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "size": 0
+    },
+    {
+      "path": "config/CustomSkinLoader/CustomSkinLoader.json",
+      "sha256": "31ab7090efe1cdb5b59c97a2fdfbcaf1f04a039dae6a4cb04b5e3b4c790384ba",
+      "size": 580
+    },
+    {
+      "path": "config/vsg-cosmetics.json",
+      "sha256": "831fd30bc48f190fcbb248ec6df481a444d51f93884a07affa28cce61e5676a8",
+      "size": 39
     },
     {
       "path": "defaultconfigs/.gitkeep",
@@ -16,8 +26,8 @@
     },
     {
       "path": "modlist.json",
-      "sha256": "0e769e290d28a3bcb6a2ff6a4bbefded4e58d403de8bc34c2eb9616a04fa7540",
-      "size": 15571
+      "sha256": "7d69819c9bf55fca7a144b35f73e6047c952fa71ac60c4083ecb26fbc9a1354a",
+      "size": 16554
     },
     {
       "path": "mods/aerowarptics-1.4.0.jar",
@@ -155,6 +165,11 @@
       "size": 2185379
     },
     {
+      "path": "mods/CustomSkinLoader_Universal-15.2.jar",
+      "sha256": "043d0828483746391209f948d36bed8d14b86b7aece87dca83e60fec6d802a6c",
+      "size": 224975
+    },
+    {
       "path": "mods/Design-n-Decor-1.21.1-2.2b.jar",
       "sha256": "af0264e8ba44b77744d9a6173b79fcc39758c5b975fbb377d4000e85bfcd2c8f",
       "size": 6329899
@@ -213,6 +228,11 @@
       "path": "mods/interiors-0.6.1 v3.jar",
       "sha256": "d230a2960dcb0c3d5753bc1d4adb71c8c18c9491b8e3cfd4a6b56533dae7a2c6",
       "size": 471085
+    },
+    {
+      "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+      "size": 2540723
     },
     {
       "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
@@ -286,8 +306,8 @@
     },
     {
       "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
-      "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
-      "size": 12986135
+      "sha256": "c7bf043ef35a6dfea0e18681c1f4d58873b782402bf9e1b9677fc53288963556",
+      "size": 12968419
     },
     {
       "path": "mods/saturn-mc1.21.1-0.1.5.jar",
@@ -303,6 +323,11 @@
       "path": "mods/sliceanddice-4.3.4-neoforge.jar",
       "sha256": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201",
       "size": 1356389
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.14+mc1.21.1.jar",
+      "sha256": "fe9fbed5eba308a365918ae3edfc332584dbb755aabf5f4d37bf94a9cea5c651",
+      "size": 1298422
     },
     {
       "path": "mods/StreamsReflowing-1.21.1-neoforge-2.17.5.jar",
@@ -323,6 +348,11 @@
       "path": "mods/voicechat-neoforge-1.21.1-2.6.22.jar",
       "sha256": "63116a4d21bd57221482d971dd85822f7c723c210b60411670cdb0aa26873cac",
       "size": 4918442
+    },
+    {
+      "path": "mods/vsg-cosmetics-1.0.0.jar",
+      "sha256": "6ced75b045072159864b34641a4e7e2985bb826ac2f3c6628a68010c18ee3987",
+      "size": 11237
     },
     {
       "path": "mods/vsg-menu-1.0.0.jar",
