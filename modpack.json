@@ -1,8 +1,8 @@
 {
-  "pack_version": "1.1.3",
+  "pack_version": "1.1.4",
   "mc_version": "1.21.1",
   "loader": "neoforge",
-  "generated_at": "2026-12-20T11:03:31.645Z",
+  "generated_at": "2026-12-20T12:55:52.258Z",
   "files": [
     {
       "path": "config/.gitkeep",
@@ -13,6 +13,11 @@
       "path": "config/CustomSkinLoader/CustomSkinLoader.json",
       "sha256": "31ab7090efe1cdb5b59c97a2fdfbcaf1f04a039dae6a4cb04b5e3b4c790384ba",
       "size": 580
+    },
+    {
+      "path": "config/fml.toml",
+      "sha256": "87e16331c7a539f2de422152c71f130354eb7976d3bc30d474bf47afdc50ccfb",
+      "size": 77
     },
     {
       "path": "config/vsg-cosmetics.json",
@@ -26,8 +31,8 @@
     },
     {
       "path": "modlist.json",
-      "sha256": "46fd8d92ab3867efd6705712aff337266f9e8b3b675a43b85082f89325f64a6c",
-      "size": 16554
+      "sha256": "b3d5cb17d93723bc4c5d92b04ef8d83174aa7dbd5ba96f2113ca7b1482092542",
+      "size": 15584
     },
     {
       "path": "mods/aerowarptics-1.4.0.jar",
@@ -68,11 +73,6 @@
       "path": "mods/CinematicInteraction-NeoForge-1.21.1-0.18.2.jar",
       "sha256": "e7b516f510959f4f249d75445cc46d44a6cc12332bedcbe1d3ded9f89a16d304",
       "size": 1009597
-    },
-    {
-      "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
-      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e",
-      "size": 18382
     },
     {
       "path": "mods/ColdSweat-2.4.5.jar",
@@ -205,11 +205,6 @@
       "size": 3160490
     },
     {
-      "path": "mods/ferritecore-7.0.3-neoforge.jar",
-      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
-      "size": 121559
-    },
-    {
       "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
       "sha256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee",
       "size": 639024
@@ -265,11 +260,6 @@
       "size": 347845
     },
     {
-      "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
-      "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a",
-      "size": 643128
-    },
-    {
       "path": "mods/moonlight-1.21.1-3.9.5-neoforge.jar",
       "sha256": "9f9ade6b4fec9f7e8e8fe6f891de5d8f89a066e3b8353591faaebf255e320776",
       "size": 2394414
@@ -306,13 +296,8 @@
     },
     {
       "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
-      "sha256": "c7bf043ef35a6dfea0e18681c1f4d58873b782402bf9e1b9677fc53288963556",
-      "size": 12968419
-    },
-    {
-      "path": "mods/saturn-mc1.21.1-0.1.5.jar",
-      "sha256": "f49f4b51faeb4e9eb7568723fa259c0da1c3460f8019597f04a54c2137b76c32",
-      "size": 84147
+      "sha256": "178ce919af6fdf36d334ff77a2ad566eef674340763e3bef7d02b720c099ca8b",
+      "size": 12972650
     },
     {
       "path": "mods/skin-weathering-neoforge-1.2.7-1.21.1-neoforge.jar",
@@ -350,14 +335,14 @@
       "size": 4918442
     },
     {
-      "path": "mods/vsg-cosmetics-1.0.3.jar",
-      "sha256": "cb55a560804a1b579f87d24b1aed66388990611a47fbe1770728eebace6b5bd9",
-      "size": 31189
+      "path": "mods/vsg-cosmetics-1.0.4.jar",
+      "sha256": "bc371a5b6f7004dc6e8d213fa4bf5ba67a450d6c7e42b695f7e39ee67f2c2417",
+      "size": 37627
     },
     {
-      "path": "mods/vsg-menu-1.0.0.jar",
-      "sha256": "3ff2c5125c310ba3310182cdca475ae2b7430d854adeb50bcab490e01271d9cd",
-      "size": 13473296
+      "path": "mods/vsg-menu-1.0.1.jar",
+      "sha256": "91397a7db4cc062c64edde44257034d763161e7a90bc03a86c253aa52ffeb25e",
+      "size": 13476322
     },
     {
       "path": "mods/Zeta-1.1-41.jar",
