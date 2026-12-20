@@ -1,8 +1,8 @@
 {
-  "pack_version": "1.1.2",
+  "pack_version": "1.1.3",
   "mc_version": "1.21.1",
   "loader": "neoforge",
-  "generated_at": "2026-12-19T13:01:31.958Z",
+  "generated_at": "2026-12-20T11:03:31.645Z",
   "files": [
     {
       "path": "config/.gitkeep",
@@ -26,7 +26,7 @@
     },
     {
       "path": "modlist.json",
-      "sha256": "5bf837c1306d275d8af7814a7c9deefbea190e1abe0ede4adec28f0fcbd99483",
+      "sha256": "46fd8d92ab3867efd6705712aff337266f9e8b3b675a43b85082f89325f64a6c",
       "size": 16554
     },
     {
@@ -350,9 +350,9 @@
       "size": 4918442
     },
     {
-      "path": "mods/vsg-cosmetics-1.0.2.jar",
-      "sha256": "4dfd4a19f3ed58fcc597c1451eb96ccd67ec89126fec8dbba4456c85836b60f3",
-      "size": 26774
+      "path": "mods/vsg-cosmetics-1.0.3.jar",
+      "sha256": "cb55a560804a1b579f87d24b1aed66388990611a47fbe1770728eebace6b5bd9",
+      "size": 31189
     },
     {
       "path": "mods/vsg-menu-1.0.0.jar",
