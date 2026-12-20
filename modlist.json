@@ -1,6 +1,6 @@
 {
   "name": "CreateWelt",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "mods": [
@@ -493,11 +493,11 @@
       "enabled": true
     },
     {
-      "filename": "vsg-menu-1.0.1.jar",
-      "sha1": "8c1aed5045354e0d39f91a1ff3c1d40788de8aaa",
-      "size": 13476322,
+      "filename": "vsg-menu-1.0.2.jar",
+      "sha1": "22023b0d6f2b0234caf235a1a9e9b5c449c6e805",
+      "size": 13506443,
       "source": "bundled",
-      "title": "vsg-menu-1.0.1",
+      "title": "vsg-menu-1.0.2",
       "enabled": true
     },
     {
@@ -509,5 +509,5 @@
       "enabled": true
     }
   ],
-  "pack_version": "1.1.4"
+  "pack_version": "1.1.5"
 }

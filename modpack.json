@@ -1,8 +1,8 @@
 {
-  "pack_version": "1.1.4",
+  "pack_version": "1.1.5",
   "mc_version": "1.21.1",
   "loader": "neoforge",
-  "generated_at": "2026-12-20T12:55:52.258Z",
+  "generated_at": "2026-12-20T13:06:09.382Z",
   "files": [
     {
       "path": "config/.gitkeep",
@@ -31,7 +31,7 @@
     },
     {
       "path": "modlist.json",
-      "sha256": "b3d5cb17d93723bc4c5d92b04ef8d83174aa7dbd5ba96f2113ca7b1482092542",
+      "sha256": "09e85c5f6c7da4ebfdf8834dfd5fa9a42e0c5a44b599c178f3c704c0cb0bdb72",
       "size": 15584
     },
     {
@@ -340,9 +340,9 @@
       "size": 37627
     },
     {
-      "path": "mods/vsg-menu-1.0.1.jar",
-      "sha256": "91397a7db4cc062c64edde44257034d763161e7a90bc03a86c253aa52ffeb25e",
-      "size": 13476322
+      "path": "mods/vsg-menu-1.0.2.jar",
+      "sha256": "f196810b9163da3462f96cebe0c81409c9a305c6f37e05f4f6d5ae5bb54ec363",
+      "size": 13506443
     },
     {
       "path": "mods/Zeta-1.1-41.jar",
